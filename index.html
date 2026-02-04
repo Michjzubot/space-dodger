@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Space Dodger</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="title">Space Dodger</div>
+    <div class="meta">
+      <div id="status">Press <b>Space</b> to start. Move with <b>← →</b> (or A/D). Shoot with <b>↑</b> (or W).</div>
+      <div class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>Best: <span id="best">0</span></div>
+        <div>Lives: <span id="lives">3</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <canvas id="game" width="480" height="720" aria-label="Space Dodger game" role="img"></canvas>
+    <div class="hint">
+      <div><b>Mobile:</b> drag left/right to move · tap to shoot</div>
+      <div class="small">No libraries. Runs in one file set.</div>
+    </div>
+  </main>
+
+  <footer>
+    <button id="btnRestart" type="button">Restart</button>
+    <button id="btnMute" type="button">Mute</button>
+  </footer>
+
+  <script src="game.js"></script>
+</body>
+</html>
